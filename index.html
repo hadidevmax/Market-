@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VÉLORA — انتخابی برای قدم‌های خاص شما">
+  <title>VÉLORA | فروشگاه کیف و کفش</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان <span>✦</span> تجربه‌ای متفاوت از خرید</div>
+  <header class="site-header">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+    <a class="brand" href="#"><span class="brand-mark">V</span><span>VÉLORA<small>WALK YOUR WAY</small></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#new">تازه‌ها</a><a href="#shoes">کفش</a><a href="#bags">کیف</a><a href="#story">داستان ما</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="جستجو">⌕</button>
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="تغییر تم">☾</button>
+      <button class="icon-btn account-btn" id="accountOpen" aria-label="حساب کاربری">♙</button>
+      <button class="cart-button" id="cartOpen"><span>سبد خرید</span><b id="cartCount">۰</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> COLLECTION / 2026</p>
+        <h1>استایل تو،<br><em>امضای تو.</em></h1>
+        <p class="hero-desc">برای قدم‌هایی که قرار نیست شبیه هیچ‌کس باشند. مجموعه‌ای از کیف‌ها و کفش‌های خاص، برای هر لحظه‌ی زندگی تو.</p>
+        <div class="hero-cta"><a class="primary-btn" href="#new">کشف مجموعه <span>↙</span></a><a class="text-link" href="#story">داستان VÉLORA <span>←</span></a></div>
+        <div class="hero-meta"><div><strong>۰۱</strong><span>طراحی متمایز</span></div><div><strong>۱۰۰٪</strong><span>انتخاب باکیفیت</span></div><div><strong>+</strong><span>جزئیات فکرشده</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-sticker">NEW<br><b>DROP</b><span>✳</span></div>
+        <div class="hero-caption"><span>THE EVERYDAY ICONS</span><b>01 — 06</b></div>
+        <div class="vertical-note">VÉLORA / OBJECTS OF DESIRE</div>
+      </div>
+      <div class="hero-bottom-line"><span>SCROLL TO EXPLORE</span><span>✳</span><span>TEHRAN · EVERYWHERE</span></div>
+    </section>
+
+    <section class="ticker"><div>GOOD DESIGN <span>✳</span> GREAT DETAILS <span>✳</span> YOUR NEXT FAVORITE <span>✳</span> GOOD DESIGN <span>✳</span> GREAT DETAILS <span>✳</span></div></section>
+
+    <section class="section products-section" id="new">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU / 01</p><h2>تازه از راه رسیده‌ها<span>.</span></h2><p class="muted">قطعاتی که به‌سادگی از کنارشون نمی‌گذری.</p></div><a class="text-link" href="#catalog">مشاهده همه محصولات ←</a></div>
+      <div class="toolbar" id="catalog">
+        <div class="filter-tabs"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="shoe">کفش</button><button class="filter" data-filter="bag">کیف</button></div>
+        <label class="sort-label">مرتب‌سازی <select id="sortSelect"><option value="featured">پیشنهاد VÉLORA</option><option value="low">ارزان‌ترین</option><option value="high">گران‌ترین</option></select></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="editorial" id="story">
+      <div class="editorial-photo"></div><div class="editorial-copy"><p class="eyebrow">BEYOND THE ORDINARY / 02</p><h2>جزئیات کوچک،<br><em>تفاوت‌های بزرگ.</em></h2><p>ما باور داریم استایل فقط چیزی نیست که می‌پوشی؛ حسی است که با خودت حمل می‌کنی. هر انتخاب در VÉLORA با توجه به فرم، کیفیت و کاربرد روزمره شکل می‌گیرد.</p><a class="primary-btn" href="#new">دنیای VÉLORA <span>↙</span></a><span class="editorial-index">V / 2026</span></div>
+    </section>
+
+    <section class="category-section section">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FORM / 03</p><h2>از کجا شروع کنیم؟</h2></div></div>
+      <div class="category-grid">
+        <a class="category-card category-shoes" href="#shoes"><div><span>01 / SHOES</span><h3>کفش‌هایی<br>برای جلوتر رفتن</h3><b>مشاهده کفش‌ها ↙</b></div></a>
+        <a class="category-card category-bags" href="#bags"><div><span>02 / BAGS</span><h3>همراه همیشگی<br>لحظه‌های تو</h3><b>مشاهده کیف‌ها ↙</b></div></a>
+      </div>
+    </section>
+
+    <section class="newsletter"><div><p class="eyebrow">THE VÉLORA LETTER</p><h2>خبرهای خوب،<br>اول به تو می‌رسند.</h2><p>برای دریافت تازه‌ترین کالکشن‌ها و پیشنهادهای اختصاصی عضو شو.</p></div><form id="newsletterForm"><input type="email" placeholder="ایمیل تو..." required><button type="submit">عضویت <span>←</span></button><small id="newsletterMsg">با عضویت، از خبرهای تازه باخبر می‌شی.</small></form></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">V</span><span>VÉLORA<small>WALK YOUR WAY</small></span></a><p>انتخابی برای قدم‌های خاص شما.</p><div><a href="#new">فروشگاه</a><a href="#story">درباره ما</a><a href="mailto:hello@velora.example">تماس</a></div><small>© 2026 VÉLORA. تمام حقوق محفوظ است.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer drawer" id="cartDrawer" aria-label="سبد خرید"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>سبد خرید <span id="drawerCount">۰</span></h3></div><button class="close-btn" data-close>×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="total-row"><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div><button class="primary-btn checkout-btn" id="checkoutBtn">ادامه و ثبت سفارش <span>←</span></button><small>هزینه ارسال در مرحله بعد محاسبه می‌شود.</small></div></aside>
+
+  <section class="modal" id="accountModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">WELCOME TO VÉLORA</p><h2 id="accountTitle">خوش اومدی!</h2><p class="muted" id="accountSubtitle">برای تجربه خرید بهتر وارد حساب کاربری شو.</p><div class="auth-tabs"><button class="auth-tab active" data-auth="login">ورود</button><button class="auth-tab" data-auth="register">ثبت‌نام</button></div><form id="authForm"><label id="nameField" class="hidden">نام و نام خانوادگی<input type="text" placeholder="نام شما"></label><label>شماره موبایل یا ایمیل<input type="text" required placeholder="مثلاً 0912..."></label><label>رمز عبور<input type="password" required minlength="4" placeholder="حداقل ۴ کاراکتر"></label><button class="primary-btn" type="submit" id="authSubmit">ورود به حساب <span>←</span></button><small id="authMessage">این نسخه نمایشی است؛ اطلاعاتی به سرور ارسال نمی‌شود.</small></form></section>
+
+  <section class="modal search-modal" id="searchModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">FIND YOUR FAVORITE</p><h2>دنبال چی می‌گردی؟</h2><input id="searchInput" type="search" placeholder="نام محصول را بنویس..."><div id="searchResults"></div></section>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
